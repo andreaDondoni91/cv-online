@@ -8,3 +8,9 @@ npm-debug.log*
 .claude
 coverage
 .eslintcache
+test-results
+playwright-report
+
+# CV generator (scripts/cv)
+.venv
+__pycache__

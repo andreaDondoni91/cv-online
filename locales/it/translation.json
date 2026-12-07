@@ -35,8 +35,7 @@
           { "type": "Added", "text": "ownership della manutenzione e dello sviluppo frontend dei due siti pubblici aziendali." },
           { "type": "Added", "text": "workflow di sviluppo assistito da AI (GitHub Copilot, Claude) per velocizzare il ciclo di rilascio." },
           { "type": "Added", "text": "Docker per l'ambiente di sviluppo locale." },
-          { "type": "Added", "text": "Jest per i test unitari del codice frontend." },
-          { "type": "Added", "text": "creazione della suite di test automatici con Playwright sui siti live." },
+          { "type": "Added", "text": "test automatici: unit test del frontend con Jest e una suite Playwright, creata da zero, che verifica i siti live." },
           { "type": "Added", "text": "servizi cloud AWS e Heroku per il deploy." },
           { "type": "Changed", "text": "aggiornamento continuo di librerie e framework del progetto." },
           { "type": "Improved", "text": "esperienza utente end-to-end, dal brief al deploy in produzione." }
@@ -101,6 +100,7 @@
     "dependencies": [
       ["javascript", "^12 anni"],
       ["react", "^4 anni"],
+      ["next", "^1 anno"],
       ["gatsby", "^4 anni"],
       ["tailwindcss", "^3 anni"],
       ["html5-css3", "^12 anni"]
@@ -115,13 +115,94 @@
   "projects": {
     "eyebrow": "# projects/",
     "title": "Progetti",
-    "intro": "Questa sezione cresce insieme al repo — aggiungerò altri progetti reali man mano che li pubblico.",
-    "featured": {
-      "tags": ["react", "gatsby", "tailwind"],
-      "title": "Questo portfolio",
-      "description": "Il sito che stai guardando ora — costruito e deployato da zero, dal design al CI/CD su Netlify.",
-      "linkLabel": "Vedi il repo →"
-    }
+    "intro": "Progetti personali, dall'idea al deploy.",
+    "privateRepo": "repo privato",
+    "items": [
+      {
+        "id": "switchback",
+        "tags": [
+          "next.js",
+          "typescript",
+          "ai agent",
+          "playwright"
+        ],
+        "title": "Switchback",
+        "description": "Un agente AI che pianifica road trip di più giorni rispettando ore di guida, budget e date. Usa strumenti reali (percorsi, meteo, luoghi, cambi valuta) e cita una fonte per ogni dato; quando qualcosa cambia ripianifica solo i giorni coinvolti, lasciando intatti quelli già prenotati. Un validatore deterministico controlla il piano a ogni modifica.",
+        "privateRepo": true,
+        "links": [
+          {
+            "label": "Guarda la demo →",
+            "href": "https://switchback-trip.vercel.app/?demo",
+            "kind": "demo"
+          }
+        ],
+        "terminal": [
+          {
+            "prompt": "cat stack.txt",
+            "output": "next.js 16 · react 19 · typescript · supabase · leaflet · docker"
+          },
+          {
+            "prompt": "make check && make e2e",
+            "output": "jest ✓ · playwright ✓ (8 dispositivi) · eval: 12 scenari"
+          }
+        ]
+      },
+      {
+        "id": "eventi-settimana",
+        "tags": [
+          "next.js",
+          "typescript",
+          "redis",
+          "docker",
+          "ai"
+        ],
+        "title": "Eventi della settimana",
+        "description": "Scegli una città e trovi gli eventi dei prossimi 7 giorni, divisi per categoria. Cerca su biglietterie, siti di eventi e post pubblici dei social, legge i dati strutturati schema.org e usa modelli AI, con fallback automatico tra provider, per estrarre e classificare il resto, segnalando gli eventi adatti ai bambini.",
+        "privateRepo": true,
+        "links": [
+          {
+            "label": "Apri l'app →",
+            "href": "https://events-silk-one.vercel.app/",
+            "kind": "app"
+          }
+        ],
+        "terminal": [
+          {
+            "prompt": "cat stack.txt",
+            "output": "next.js 16 · react 19 · typescript · tailwind 4 · redis · docker"
+          },
+          {
+            "prompt": "sources --list",
+            "output": "ticketmaster · searxng · tavily · schema.org · groq · openrouter"
+          }
+        ]
+      },
+      {
+        "id": "portfolio",
+        "tags": [
+          "react",
+          "gatsby",
+          "tailwind",
+          "jest",
+          "playwright"
+        ],
+        "title": "Questo portfolio",
+        "description": "Il sito che stai guardando ora: costruito e deployato da zero, dal design al CI/CD su Netlify, con unit test (Jest) e test end-to-end sul sito live (Playwright).",
+        "links": [
+          {
+            "label": "Vedi il repo →",
+            "href": "https://github.com/andreaDondoni91/cv-online",
+            "kind": "repo"
+          }
+        ],
+        "terminal": [
+          {
+            "prompt": "git remote -v",
+            "output": "origin  github.com/andreaDondoni91/cv-online"
+          }
+        ]
+      }
+    ]
   },
   "contact": {
     "eyebrow": "# contatti",

@@ -25,6 +25,13 @@ export default function Contact() {
             onClick: () => track("contact_click", { method: "linkedin" }),
             spaced: true,
           },
+          {
+            prompt: "contact --github",
+            output: "github.com/andreaDondoni91",
+            href: "https://github.com/andreaDondoni91",
+            onClick: () => track("contact_click", { method: "github" }),
+            spaced: true,
+          },
         ]}
       />
 

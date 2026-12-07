@@ -6,7 +6,15 @@ const globals = require("globals");
 
 module.exports = [
   {
-    ignores: ["node_modules/**", "public/**", ".cache/**", ".claude/**", "coverage/**"],
+    ignores: [
+      "node_modules/**",
+      "public/**",
+      ".cache/**",
+      ".claude/**",
+      "coverage/**",
+      "test-results/**",
+      "playwright-report/**",
+    ],
   },
 
   js.configs.recommended,
@@ -60,6 +68,16 @@ module.exports = [
     languageOptions: {
       globals: { ...globals.browser, ...globals.node, ...globals.jest },
     },
+  },
+
+  {
+    files: ["e2e/**", "playwright.config.js"],
+    languageOptions: {
+      sourceType: "commonjs",
+      globals: { ...globals.node, ...globals.browser },
+    },
+    // Playwright fixtures receive a `use` callback: not a React hook.
+    rules: { "react-hooks/rules-of-hooks": "off" },
   },
 
   {

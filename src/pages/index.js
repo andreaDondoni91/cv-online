@@ -80,6 +80,8 @@ export const Head = ({ pageContext, data }) => {
 
   return (
     <>
+      {/* Keeps <html lang> in sync on client-side language switches, not only on first load. */}
+      <html lang={language} />
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={localizedUrl(language)} />

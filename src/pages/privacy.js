@@ -62,6 +62,7 @@ export const Head = ({ pageContext, data }) => {
 
   return (
     <>
+      <html lang={language} />
       <title>{`${title} — Andrea Dondoni`}</title>
       <meta name="description" content={intro} />
       <link rel="canonical" href={localizedUrl(language)} />

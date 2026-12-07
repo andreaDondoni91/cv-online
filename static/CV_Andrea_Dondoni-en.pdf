@@ -1,461 +1,153 @@
-%PDF-1.3
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document http://www.reportlab.com
 1 0 obj
 <<
-/PageMode /UseNone
-/Pages 2 0 R
-/Type /Catalog
+/F1 2 0 R /F2 3 0 R /F3 7 0 R /F4 8 0 R
 >>
 endobj
 2 0 obj
 <<
-/Count 2
-/Kids [ 3 0 R 13 0 R ]
-/Type /Pages
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R ]
-/Contents 7 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Parent 2 0 R
-/Resources <<
-/Font 8 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057linkedin\056com\057in\057andrea\055dondoni\0554b717978)
->>
-/Border [ 0 0 0 ]
-/Rect [ 98.21562 703.4661 275.6376 714.8661 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://linkedin.com/in/andrea-dondoni-4b717978)
+>> /Border [ 0 0 0 ] /Rect [ 98.21562 703.4661 275.6376 714.8661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057andreaDondoni91)
->>
-/Border [ 0 0 0 ]
-/Rect [ 91.86962 690.4661 216.4906 701.8661 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/andreaDondoni91)
+>> /Border [ 0 0 0 ] /Rect [ 91.86962 690.4661 216.4906 701.8661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057www\056andreadondoni\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 97.15162 677.4661 204.3306 688.8661 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://www.andreadondoni.com)
+>> /Border [ 0 0 0 ] /Rect [ 97.15162 677.4661 204.3306 688.8661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
-/Length 7606
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 57.02362 760.8661 cm
-q
-.101961 .101961 .101961 rg
-BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (ANDREA DONDONI) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 737.8661 cm
-q
-.2 .2 .2 rg
-BT 1 0 0 1 0 3 Tm /F1 12 Tf 15 TL (Frontend Developer) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 649.8661 cm
-q
-BT 1 0 0 1 0 68.5 Tm 13 TL /F1 9.5 Tf .2 .2 .2 rg (Mobile: 333 4200235  ) Tj (\267) Tj (  andrea.dondoni91@gmail.com) Tj  T* (LinkedIn: ) Tj 0 0 1 rg (linkedin.com/in/andrea-dondoni-4b717978) Tj .2 .2 .2 rg  T* (GitHub: ) Tj 0 0 1 rg (github.com/andreaDondoni91) Tj .2 .2 .2 rg  T* (Portfolio: ) Tj 0 0 1 rg (www.andreadondoni.com) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 609.86610 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 46 Tm /F3 10 Tf 14 TL .934488 Tw (Frontend Developer with over 10 years of experience building web applications, specialising in JavaScript,) Tj T* 0 Tw 5.492835 Tw (React and user-experience optimisation. Currently responsible for the maintenance and frontend) Tj T* 0 Tw .172577 Tw (development of DeAgostini Publishing's public-facing websites, with growing use of AI-assisted development) Tj T* 0 Tw (tools.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 587.86610 cm
-q
-.121569 .305882 .47451 rg
-BT 1 0 0 1 0 .5 Tm /F2 11.5 Tf 12 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 582.36610 cm
-q
-.75 w
-1 J
-.121569 .305882 .47451 RG
-n 0 0 m 481.2283 0 l S
-Q
-Q
-q
-1 0 0 1 57.02362 566.36610 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (Frontend Developer | DeAgostini Publishing) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 554.36610 cm
-q
-.333333 .333333 .333333 rg
-BT 1 0 0 1 0 2.5 Tm /F3 9.5 Tf 12 TL (September 12, 2022 \226 present) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 538.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Owner of the maintenance and development of the frontend for the company's two public websites) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 512.36610 cm
-q
-BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 16.5 Tm /F1 9.5 Tf 13 TL (End-to-end application development, from brief to production deployment, ensuring quality and effective user) Tj T* (interfaces) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 499.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Ongoing management and updating of libraries and frameworks) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 486.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (User experience \(UX\) optimisation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 473.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Frontend testing with Jest) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 460.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Built an automated test suite running against the live websites with Playwright) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 447.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Integration of AI-assisted development tools \(e.g. GitHub Copilot, Claude\) to speed up the development cycle) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 434.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Use of Docker for the local development environment and AWS/Heroku cloud services for deployment) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 405.36610 cm
-q
-BT 1 0 0 1 0 16.5 Tm 13 TL /F4 9.5 Tf .2 .2 .2 rg (Technologies:) Tj /F3 9.5 Tf ( JavaScript, React, Next.js, Gatsby, CSS, HTML5, Tailwind, PHP, Jest, Playwright, Git, Docker,) Tj T* (AWS, Heroku) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 389.36610 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (IT Consultant | Fincons Group, at Banca Mediolanum) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 377.36610 cm
-q
-.333333 .333333 .333333 rg
-BT 1 0 0 1 0 2.5 Tm /F3 9.5 Tf 12 TL (January 2020 \226 September 2022) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 361.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Development and testing of new features within the applications) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 348.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Collaboration with the client and project manager to refine the architecture design) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 335.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Drafting of detailed specification documents) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 306.36610 cm
-q
-BT 1 0 0 1 0 16.5 Tm 13 TL /F4 9.5 Tf .2 .2 .2 rg (Technologies:) Tj /F3 9.5 Tf ( Frontend: JavaScript, jQuery, HTML5, CSS \(media queries\), Aria framework \227 Backend: Java) Tj T* (\(MVC pattern\), JBoss, EJB, OSB, C++, PL/SQL \227 Version control: Git \(Gitflow, feature branching\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 290.36610 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (IT Consultant | Banca Mediolanum) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 278.36610 cm
-q
-.333333 .333333 .333333 rg
-BT 1 0 0 1 0 2.5 Tm /F3 9.5 Tf 12 TL (June 22, 2015 \226 January 2020) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 262.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Development of new home-banking features) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 249.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Technical analysis of issues related to planned changes, including effort estimation) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 236.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Application maintenance) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 207.36610 cm
-q
-BT 1 0 0 1 0 16.5 Tm 13 TL /F4 9.5 Tf .2 .2 .2 rg (Technologies:) Tj /F3 9.5 Tf ( JavaScript, HTML5, CSS, Java \(MVC pattern\), Ajax, jQuery, JBoss, EJB, OSB, C++, stored) Tj T* (procedures, Git, Oracle \(Toad\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 191.36610 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (Developer | People Lab S.r.l.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 179.36610 cm
-q
-.333333 .333333 .333333 rg
-BT 1 0 0 1 0 2.5 Tm /F3 9.5 Tf 12 TL (From January 2015) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 163.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Development of a new web-based attendance management application) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 147.36610 cm
-q
-BT 1 0 0 1 0 3.5 Tm 13 TL /F4 9.5 Tf .2 .2 .2 rg (Technologies:) Tj /F3 9.5 Tf ( HTML5, CSS, ASP.NET, JavaScript, Ajax, jQuery, Bootstrap, C#, SQL Server) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 131.36610 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (IT Consultant | People Lab S.r.l., at Allianz \(Milan\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 119.36614 cm
-q
-.333333 .333333 .333333 rg
-BT 1 0 0 1 0 2.5 Tm /F3 9.5 Tf 12 TL (From October 2013) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 103.36614 cm
-q
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 11.4 TL 0 0 0 rg (\177) Tj ET
-0 0 0 rg
-BT 1 0 0 1 22 3.5 Tm /F1 9.5 Tf 13 TL (Development of new features for an insurance policy management application) Tj T* ET
-Q
-Q
-q
-1 0 0 1 57.02362 87.36614 cm
-q
-BT 1 0 0 1 0 3.5 Tm 13 TL /F4 9.5 Tf .2 .2 .2 rg (Technologies:) Tj /F3 9.5 Tf ( Visual Basic, HTML, JavaScript, SQL Server) Tj T* ET
-Q
-Q
- 
-
-endstream
 endobj
 8 0 obj
 <<
-/F1 9 0 R
-/F2 10 0 R
-/F3 11 0 R
-/F4 12 0 R
+/BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
 >>
 endobj
 9 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 10 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://switchback-trip.vercel.app/?demo)
+>> /Border [ 0 0 0 ] /Rect [ 86.07462 526.9661 195.3531 538.3661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://events-silk-one.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 86.07462 438.9661 196.4171 450.3661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
-/BaseFont /Helvetica-BoldOblique
-/Encoding /WinAnsiEncoding
-/Name /F4
-/Subtype /Type1
-/Type /Font
+/A <<
+/S /URI /Type /Action /URI (https://www.andreadondoni.com)
+>> /Border [ 0 0 0 ] /Rect [ 86.07462 376.9661 193.2536 388.3661 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
-/Contents 14 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Parent 2 0 R
-/Resources <<
-/Font 8 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/Annots [ 10 0 R 11 0 R 12 0 R ] /Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 16 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 14 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ]
-/Length 1876
+/PageMode /UseNone /Pages 16 0 R /Type /Catalog
 >>
-stream
-Gau`T?#S^l'Re<23)ZT1ZsLd2k%ikiYR.oe+gEtSiFQJ*b\YL^4#83PlAr,b?m-srXA--_:kB[6m^`(`F$K$.JHNCX*A;t0KX4H,>S#4%Y&F2n-5]0!J"F1)4'N`[nX=;*SW7?,gMIbso&S+1Vu!kp:BhEdmt\Jt$dfT"T00VYq0cQi4[EQt+co#,R:3tjDa[9qA.WcuBZUk?b0Ff2bb1Sj_Q7b!1F?_3Vhi&1qQ7\XF)l=9=5,aNAN-Y34TG9uWOG7K7.1H/9;^\PAtIVok9=-JF51@:&AEVoieaMocBA(\P.QSB/r"&`geOb&15_)]f(4nBe(b#e_N8.L-HJ2L*6UYcrBX:SI)YM0JmOd@emK\QP(hkHY[i?^Zm9)&Vp'b.`E]Dh1L,h)'/f^]]!(nB6$`1Ghncb7mAG%gU3Ihl-<!\9@qG'N,7T$4.i--^kJfhQSD%&>W;9u^DQpa%X]V)*ArT?eU_[Co2\B10;?D>XGVMKdjE\1'Y[C]YZu`it>F:S6(Ru2W5Un(H,\pe.hNc%X>k&5o<O162OSLpqnt+A!ip2][*VZD[]']7NoW`HqU`RsA17964F0;;m+%RYJ(!@CUesK)6#!n;(;J'<a8P*&OpbGok`C5YhadBH4/b_i:PR4M'89Y)J*72Dh:g1'mrMSn-8=HHNOuU0La-\`ucl,h\(&Uu.A!-8J)6%5G=A$Dh<+QIr>))"#^duP:<95^T^gb2_gi1\!>kbr3>j?[$?`q;98I^bfq[M9YK.1!F65-N&+A#RV.euUB':pi#[S9b,l5PU&[MN]:ErC44GEEZp^hZqZFuB[L;G>83i_?nnlseO"[*5@UC(6JlLt@HZ0T*iH:8)Lsr\q-$$>[c?,r;>VbB1k^>fidtWt(D76/'2QbEY#`;C3?NlNPW+o$X$9Xr!>hSu]]u<k%aOq>=5o%6WuQX2=T*SW!fU\o_jCeO.@>B!:8VDXEAXnJbZF6\;n@gM6Ij2k=!YlbW9VI`q[+57`G.52g-2$8/L$6%=LUbBPcKCB/2HG&qT:e&(.%MpF%"\NN.heIbIL?.\e_DA*L8KJ/qSC`f2I`!_'!^&1Utnoea#BD#3VH:T<nZK3,\>IVO[A)W=E1A3YDiLCd6^UEY!VBE:TE"QAN=r)]DZk+s`4`ZZe(eAAJ;(T3's2P&<&Lu-(EE=@4L5Y\k-_u`UBu\_bW[r<NJ2l@,#;T]W_oj2T(P',*G%r2qrHAXc0*b3[3]RRd-5K(C#8XJ[JVE@-oQ@Nici8!l6Y=t6e,.F5JG7^sC*C6X+=+?=<P*2F?0B8Eh3$,s8IWbq0!cc6caglnER)fkPE-LA`(Zj1pPOfP_*qP*)u/eZ-n*/IOl0:LBm#sg$fY"&%qWEMItSRi8BHX]#,KfhP]1ITUlHS^O$>>#bIo_uE\N5Kn[g4;&]gJTdT?c1<[:WpG0Rqs^9tP4L0oR^1qp](@G#o^GJ&9*D0B8g&mPZJn**r!,R7g@ZH%-%j4m,><5O<q0P)c[T')pgeNLreD.]?peC26qkF#R1E.N"^mmH4UZc84D2\P0,J02sOY,]Al.:+^EA!Wgl2(e:'omZ6`MK)LR&@!dNVN%SB<opjZl[`ugCHnB^YKjoVcUTi2C%E]2d\cb*)0P\#i@a0YOc16FE@*k90Z-rpSJ->m[84t:U`%dBNu5CJ9)7"Vg%!or?,PFeh>$7TPAr:f$:_4gpNl5!W\L^+HY'*pNt/(WWA7k9;Q84a+QG25Qn6<KJJBb]S5Bai>+J%THu)!mj6?$VG7S&HJ/)Z>("ZFPnCr)u'UG8!\OK=d=.<m?%',[-`W[ZbRa$G""F%opV2Oo@Tog1?`@[oT[WtI+3H"_qh<C3$GrWL.SN^E!E:ON4(`7G~>
-endstream
 endobj
 15 0 obj
 <<
-/Author (Andrea Dondoni)
-/CreationDate (D\07220261119094609\05301\04700\047)
-/Creator (\050unspecified\051)
-/Keywords ()
-/ModDate (D\07220261119094609\05301\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (\050unspecified\051)
-/Title (CV Andrea Dondoni)
-/Trapped /False
+/Author (Andrea Dondoni) /CreationDate (D:20261207131908+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261207131908+01'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (CV Andrea Dondoni) /Trapped /False
 >>
 endobj
+16 0 obj
+<<
+/Count 2 /Kids [ 9 0 R 13 0 R ] /Type /Pages
+>>
+endobj
+17 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2364
+>>
+stream
+Gau`U?!$&E'>EX2bW5,\ZYti.r"1;]2*ffJ_a9ZbgKnio3(a`1Ot59te'fDrOW4T2P2^Z<P9hU7YF0Z*cTIZd'(GCGf^E>\E&*$?Ers:8d1f.8L+p2jroi:$"1#KoMI"O=g-3GlcgA*o"J<TT0(DIK%po7dZNIR+eo&jm**r?tHcCbX*OL.EB=Ig\SD@H1kMcT&*anVij7`r\D"A[cFl,BIT9miTdb,O7A=]9,-$(C\E5nK::ask34)Dr7c/Bunhi3R:&fBrS>M#C467ja%I9'i1fJ*LpJ5:E'21dp)*<VQ?c)<^$&jO$%I[SG0(N,u02C]A@l\`kU2S"pi@*b+0NE'C?E+s2Sips$)G.9;N(li)=GN4^3WZI2.qN9s5MX`3d1S3J?@r&>+G?0F+h98.KI&[<NY:M7@$b%st$>>FaT6'CBCUs0*j]=9RQV/7tnOfgMjLa4j$p,IH/[hc:/.`\t-i=>o=u**6:fCcZn/>pp@5'=D^hh;(_8\ah<:GS'>fk3@/7f-cJnO4$QZ,NgkV1CHc(,3(BDb5:f_%>9\0cr77[)W/0GGDRLG_jWc2!lBf")6eL"8r[@L8K7.Ji(7_-j9"jS'(E%gE=tcP]s9's\:`/rBNTNih&-M0P%-%DXdNS#It%P/Eq0,D:E^n5BOj3CjXX1g*,iGg6l#:")e:KfP-D)]QJK6^hRKbLm#5ju5V?j[tBRD6grf]tdijLcX?$C%4dEmXcC&;5]'%$f`peXXn#u)JL@j/3m/,=RUmsS+HVuG]@f\6S81`d(d9X?_@&LN\fsRDX\W8*5M\p]%e%ImDf<C:!=dI&D'Dji.6F;:AaF%c2Mm\P8Yuj"4e6>s0[9W)^(+uO9YD#]_q^`2SY,$W$H9rg5r-kRu^:;q$nmfn"\J0D+KfG2:h[m4@,k\:X(>>TQ7Wp=^5iKrD`omF[tHD3^F;2dYdR20k9mgFgI/H2c>*/l+O#HF%]MmlZ,FR9;u0*J`R9I.^F2>21SI"?-l1?IB[Xr;hFJ]a^M=^%@imbeR:NDn/THH@u)5sBf.?&eQo.NbOQu,ZU,W0pnL+%ba157CcZ-PlP$UF=J_a';QN`LRUdf4G5"H73E$.0S4YhPQ3(+?dg7?-cQaM7+)?b%a]:GskA6ja@hW+<p:bMEMJH)H"RfO/rdOTM@u"e1IiRf*rj<5FH.dnUqq!,81^G%IfKFq:K"ZnI&C;V&F)!U6!s#V.FTQY.V85K2W'GUY#`CC%;[H$PEZjRdU&"&h$.^fe(Y/t!TU@F?A9Tg1[XURA0mDbHfq$!Z9"@cs.&VY4'8FFndD9FRREDjMWEVoZM-pcj&VPM42VXFpj:TS<g,"CSW7XAPj:b$mY@XU*g[OD?e*=2g7&XPr=LCpE2:L9(QJMi(]kBKPDnRl)UJ/1?PSpae?7MX\.!3M\?`aEDeN79F%Bordls&mA?u,S#k1P!9M`Db<n7hOj.WSpMisrMd'*e`6#*(9?VabLC0Ypm<Cu&m90HXuE-KK$b5puYl7dFN:/B%K\j:iEj00&,M_.38=<KT=-F#^u?J\l&i`0?q#BJAHLEV,h3f-Pa>H>-P7YACV<>;4NT2$bVagW"P?UHPaD30oD3$^`]<(ODp&3-gp<WR#/cY_@GY>YgUrFKANsB/SH;Lk8]AZ%75:Y%Z?dBHqGa9t=d\:n?C:ga=EN=QLEm2;!kM3dY((9rHP$9j!FPNC%JpkNTRG<(UNL]#hg74*:=iUoJ/MN]0AliCh#ZEii-9<OaF$Z+)6+Z_gC<mQNVWds/NCnP%?LVunGGQ+=;%h6fFr4b]-_f]GftkiIZD:^m5f-P"o?na#i1T2G0^NeUoD8jcsRc:kB;B6(,mZ-bfF!l(X"/Y&gfYRO+a0dGQ2LUXVSGJ7_FI&V_t?M"*i?&-YI!c,``o-K5cdAtGuK6X-(%@LjuF/4r/HSoGk@k&Qpoi.C3!(=>,2uiCjCiOID\=dr#,rTiL$dZ*[`EG&pp9Ze',!R@PRG:_$1G>,7rtL08c\<+,db*oZi6N?;)Leo355rr[HaT!Gp1Bs`bh`gqrW+V&ZYDMo4M6iLh?3`MXE*(7.*IlflSjbSgnYQ@0oTAF@lKicViA,TMGBUr&*ZL>+[5R#>Q^j$FF?Tu0Qa]Q)SC#7)q4%q/'kbO"7iNN,\dlV[(##[L"9)$2E41#fOS*LL)4l>hf.-'CckY0!P"6XU3H):m&i.U2]T?ZrK4EPq+X2J.$\GUVV%?0rm(VOV[d]IC@],%`"1^ELO;Ni4"KrVi)K\ib*&MR2Q@cahOVA>8Zp5#J-9d\cn1/7gcp3G-3?"";Mk9B<bT\7<$?%Ds-^rJG6c@d+nA^+'t@J>d#9?K:iGoL-WT-`DkoXXk5~>endstream
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2705
+>>
+stream
+Gau`U?$"^l&q0MXkc1c=FnT9I?O30M_E_oW@Ul1o^A)7j%5>'6BJh$E<8AY2B-a^<(LlL[^5aWb)Bj7tSC;ntjcGHdVgOQf7&M1KIr`VM.@cL[><[a.lA#WE4`Jtb2HuL7H@\_kQ><m\^qoKDCmW?@oDhs3*\Q_[9a^'nUe?_b^/)mE&*\$E;HK`q82NssrCJ0UVd.\Q.*^q,``?t'<eHd::;V(`4o?K:QJR)c5iHnos(uS``nrD\!di*Cb:EV?e'FqX\f4:*3r-V=0.`/rFR-L=>nkD<>hed`(ub?r7Vpo&+`DELkM]02($A:"l1!8<[E=us%_EqN]"9TTXUQ&Fjs`qJ:3&ZPMI_iaFd2KRMZp^c32r1"Z6GUSPflCOPgc/!Cs(o\]7F>R)(1PAA3OX0aE7B=)Lf<ch1")tK.AI55PZ8)/U..KNe]`cV)"03_:?TsG$@%K8/H*Y`_e?Dh4W&<A6noHnk4VLSSjHpjXc"E[tgYfE@nscp.Kpp@-8sMgcHV+\B$F5UcZI8!5k5T!JX*L75Mc$7]/#fjdaNWD$j%lY6j2`QA^FOL-`"IJb^eDnd`lI+08mKE3^#&:@L<3hK>@re31P(M9NEe3QYj4O#S7Ebulq<OWr_K(o;UO>0;McR.Jt+&2DLO\Ie"in/65Bp_s$7k#7QQKr%KD%_#hQ,:Lgp]m/Do8kd]siq.LQ!8p*5'u6-%jr=")dTAn2bP_&9c"/Boc,?:7122<tBLsr]1l\sQ&W="u#cssCY5@qM:A%,CIp%c7LGb$4?W*\KB/uU+6?0RdK*6Fm;TU4u1DJ<+?C.W(9-)9Pqt5LYFuca0UcQK%:n$0O8S5SDGRk+1DCFp5j^AB*_8^+CBDIFHm*fW:&P.S.WTthPk/k4M[48F"oR`Jn(G&Df]:a4M6tM'E:rH=cW[_XVS4XZ#1flJqA`h?-JEo#,If6ks-uZPbp[\-\.LZ$]1Fa'mnc=\RV:rG7`VW%soHTQ8\CL-kgtI0CYjJp]\5"h>!ANnQ]+#,E/\gQJ+$R/ijSXPS;?(6UFkIY\kiV0)h[RU`/4=+C*Xud?Bo/$+p6frBG*&#VR$3R_F5=9[s!0GXH[W*2Fo>[l%-+22dHlmEnpaPM!#<K4,E:2Pnk.MQceWb_(X&j@D/juRQCpUs#2sLVTLItEX%SiaojDHIT!dL%`"S&?=Uc>/oM-@_*;`5a[b22h(55DS#KgD=+XZ6%,5=!I^l%`Hkso,MhOqJ)2B@HZ7#W+:KJ42\)5/b7*I.\Ic)?4D,t'/%36FeN[j[Mr@#u5HM\@fsEkVj?D%,&=+oeA2:(]P"iC@#g(R[U0)F5(D'qCaeGbgJ]mZ?EWR^$tWs+>5E8(sK&r22tO$^QUYXCoohAP9.R0/=3OkCMU$rV(@0.qB'&Y-^MQ]>3UsLB^$I*bebl_.j;LTFI5(!b)]'!C3\sDCRQ/OP,(`BP@fF%*)LK<':^ti1,\O468f[W""4&hT+U,:dCBF%rH_"Jo<UUFG%G1`]*GnooRua`>^YpCm&`WlH/7]K*U4c'euUr3oaheWA>IBnYKs7+<C.l89t=L:D-K]CFr5>6>A%fJBI+5k>MJm)O>VpU\_!YOdDpc.?WC-acug'B(R5shh_>=R3Z1M1@,d&oe0iCcL6ks.Xt,rA@+M(?ntshX*72"Fi0tb"R/=B<$jCj#uaGi9HRXt.dC+FcgADgl`Dl`16F+V)On]JW"%aY\(PQ3Usu07;IsnPiN+C^&N/9dYP%WhpZ6F0@:)me@[Z4%X@Up0dWiTT(&#OD!MM\/&C*)/PpoU]j^r/I+LT'qGAu@)R?W*@28j?ST#p`gQcFdYR./FT4tl?&;mlcc17m*FjRDRNr9YoG<!%jRmePt;$Oo5t4;\QD-t(BUDRWqZ!IN+`fnE0")Phfc;KoI(Nu7Y&VCs@-)\+sA481Ul+)"qsH@rq=(D%Pq3Y/t6dBn);j)'7;8uWQZdL<8XGP4Od:tb8DG9mBDJB;)g@&:+3[c\*>gO&+UcPpm3Q+fJYAd87:CZJ7b\)6]KO0,t6BQuYR*]BsHES@(d1#>C_UDh^lp,)DaXR.`J8eADJhBt*]k`orAT'$J+:hl#.ggKSul$;='+__lif/;RtRHuU>klUS;I?MZ_K-m+&k^L+d=W4!ER+<.2TLJ\B-?^&*`:Qjjn\nM:.u5-1fD-HJ39Rib05?m8]mpDjBI!'gQ?3=$7O]`1R,b;?C`,I$FLs:AM:<L7=Y"Zus76PMlaX,XJ`ujBG!"[@lEZ.UG3_jM&#c(HWiu@T!T/^3*Lemi6>Ktg/NU5:bOV$s&p.ao_4GOL3R2eb]33A\2j;&nogG+=ruq$]K9.-"fugZo4;V2L?o%qHA=^te!rj-ljk)eC@`;'6.O'\#N`(7R#;uB4E((X0(P?$W6Dpu2jhU_<L@$rXCtfjRm68A\?a7le4-sSe4(nL1"lAe'Dd)'>HVZBM!AnEocnnAu90Z;]*%X(KN3eN#/tpfkVhn6VO*'Y`@a[RPQYlW_XC'RTs)g5pG;K"P\3-PFT\I6Jp7Jgtm?LN;heGf9@/Kf88sCsWHn+_&SPgXUSjqrDjYEY9T*a$%3eNnDh".Lk4cQAS\UAi%6)U->b[`=k68NL_5>!`]PS9Lh.,-RN0pG!"?ieJ?`B]a:1SLcENA=>?0G")D@esH*%];`n%:?p4i&GD@R$uGBh;!I(q@J>jrWiFRruD~>endstream
+endobj
 xref
-0 16
+0 19
 0000000000 65535 f 
-0000000015 00000 n 
-0000000083 00000 n 
-0000000149 00000 n 
-0000000378 00000 n 
-0000000601 00000 n 
-0000000802 00000 n 
-0000000998 00000 n 
-0000008656 00000 n 
-0000008720 00000 n 
-0000008827 00000 n 
-0000008940 00000 n 
-0000009056 00000 n 
-0000009176 00000 n 
-0000009377 00000 n 
-0000011346 00000 n 
+0000000073 00000 n 
+0000000134 00000 n 
+0000000241 00000 n 
+0000000353 00000 n 
+0000000552 00000 n 
+0000000738 00000 n 
+0000000919 00000 n 
+0000001034 00000 n 
+0000001153 00000 n 
+0000001388 00000 n 
+0000001581 00000 n 
+0000001769 00000 n 
+0000001951 00000 n 
+0000002190 00000 n 
+0000002260 00000 n 
+0000002549 00000 n 
+0000002616 00000 n 
+0000005072 00000 n 
 trailer
 <<
-/Size 16
-/Root 1 0 R
+/ID 
+[<6f75dac28c1c990dd3b0f28db63221a5><6f75dac28c1c990dd3b0f28db63221a5>]
+% ReportLab generated PDF document -- digest (http://www.reportlab.com)
+
 /Info 15 0 R
-/ID [ <3d6c2a94707d36bc3ffac74fe2c18ffe> <3d6c2a94707d36bc3ffac74fe2c18ffe> ]
+/Root 14 0 R
+/Size 19
 >>
 startxref
-11668
+7869
 %%EOF

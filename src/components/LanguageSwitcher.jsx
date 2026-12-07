@@ -3,8 +3,8 @@ import { useI18next } from "gatsby-plugin-react-i18next";
 import { track } from "../lib/track";
 
 const LANGUAGES = [
-  { code: "it", label: "IT", flag: "🇮🇹", name: "Italiano" },
-  { code: "en", label: "EN", flag: "🇬🇧", name: "English" },
+  { code: "it", label: "IT", name: "Italiano" },
+  { code: "en", label: "EN", name: "English" },
 ];
 
 export default function LanguageSwitcher() {
@@ -39,7 +39,7 @@ export default function LanguageSwitcher() {
         hidden ? "-translate-y-[calc(100%+1.5rem)]" : "translate-y-0"
       }`}
     >
-      {LANGUAGES.map(({ code, label, flag, name }) => {
+      {LANGUAGES.map(({ code, label, name }) => {
         const active = language === code;
         return (
           <button
@@ -57,7 +57,6 @@ export default function LanguageSwitcher() {
                 : "text-muted hover:text-ink"
             }`}
           >
-            <span aria-hidden="true">{flag}</span>
             {label}
           </button>
         );

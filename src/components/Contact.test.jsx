@@ -19,6 +19,14 @@ describe("Contact", () => {
     );
   });
 
+  it("exposes a real link for the GitHub profile", () => {
+    render(<Contact />);
+    expect(screen.getByRole("link", { name: /github\.com\/andreaDondoni91/i })).toHaveAttribute(
+      "href",
+      "https://github.com/andreaDondoni91"
+    );
+  });
+
   it("offers a CV download", () => {
     render(<Contact />);
     const cvLink = screen.getByRole("link", { name: /scarica cv/i });

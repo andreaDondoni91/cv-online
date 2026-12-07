@@ -1,5 +1,8 @@
 # Andrea Dondoni — Portfolio - https://www.andreadondoni.com/
 
+[![CI](https://github.com/andreaDondoni91/cv-online/actions/workflows/ci.yml/badge.svg)](https://github.com/andreaDondoni91/cv-online/actions/workflows/ci.yml)
+[![E2E (live site)](https://github.com/andreaDondoni91/cv-online/actions/workflows/e2e.yml/badge.svg)](https://github.com/andreaDondoni91/cv-online/actions/workflows/e2e.yml)
+
 Portfolio personale costruito con **Gatsby + React + Tailwind CSS**, in italiano e inglese.
 
 Il concept: la carriera raccontata come il **changelog di un repository** —
@@ -15,6 +18,7 @@ src/components/                  → un componente per sezione (Hero, Changelog,
 src/pages/                       → home (index.js) e privacy policy (privacy.js)
 src/styles/                      → Tailwind, regole custom (grid, timeline) e font
 static/                          → CV in PDF, favicon, immagine Open Graph
+scripts/cv/                      → generatore dei CV in PDF
 ```
 
 Per aggiornare i contenuti **non serve toccare i componenti**: basta modificare
@@ -22,7 +26,13 @@ Per aggiornare i contenuti **non serve toccare i componenti**: basta modificare
 
 - Nuova esperienza lavorativa → aggiungi una voce in `changelog.releases`
 - Competenze → `skills.dependencies` / `skills.devDependencies`
-- CV scaricabile → sostituisci i PDF in `static/` (il percorso è in `cv.file`)
+- CV scaricabile → modifica `CONTENT` in `scripts/cv/generate_cv.py` e rigenera i PDF in `static/`
+  (il percorso è in `cv.file`); controlla che restino di 2 pagine:
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r scripts/cv/requirements.txt
+.venv/bin/python scripts/cv/generate_cv.py
+```
 
 ## Sviluppo in locale
 
@@ -49,4 +59,17 @@ il banner cookie non viene mostrato.
 
 ## Qualità
 
-`npm run build` esegue prima lint (`npm run lint`) e test (`npm test`).
+- **Lint e unit test** (ESLint + Jest/Testing Library): `npm run lint`, `npm test`.
+  Girano a ogni push nel workflow [CI](.github/workflows/ci.yml) e prima di ogni build (`npm run build`).
+- **Test end-to-end sul sito live** (Playwright, desktop e mobile) in [`e2e/`](e2e/):
+  contenuti in entrambe le lingue, cambio lingua, download del CV, consenso cookie
+  (nessuna richiesta di analytics prima del consenso), SEO e header di sicurezza.
+  Girano ogni giorno e dopo ogni deploy di produzione nel workflow [E2E](.github/workflows/e2e.yml).
+
+```bash
+npx playwright install chromium
+npm run test:e2e                                  # contro https://andreadondoni.com
+BASE_URL=http://localhost:9000 npm run test:e2e   # contro una build locale (npm run build && npm run serve)
+```
+
+I test bloccano sempre le richieste a Google Tag Manager/Analytics, quindi non sporcano le statistiche del sito.
